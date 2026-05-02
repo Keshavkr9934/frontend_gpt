@@ -1,0 +1,17 @@
+*{
+    color: #ececec;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    background-color: #1e1e1e;
+    margin: 0;
+    padding: 0;
+} 
+
+.App{
+    background-color: #212121;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
